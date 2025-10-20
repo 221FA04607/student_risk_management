@@ -1,0 +1,11 @@
+student_id,name,attendance_rate,avg_grade,assignments_completed,behavioral_score,participation_score,at_risk
+1001,Aarav S,0.92,85,10,8,7,0
+1002,Diya M,0.75,68,8,6,5,1
+1003,Vihaan K,0.88,78,9,7,6,0
+1004,Anaya R,0.60,55,6,5,4,1
+1005,Advait P,0.95,90,12,9,8,0
+1006,Myra T,0.70,62,7,5,5,1
+1007,Reyansh G,0.85,80,9,7,7,0
+1008,Ira N,0.55,58,5,4,3,1
+1009,Atharv L,0.98,93,12,9,9,0
+1010,Priya R,0.62,59,6,4,4,1

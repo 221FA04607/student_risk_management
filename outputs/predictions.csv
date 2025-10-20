@@ -1,0 +1,11 @@
+student_id,name,attendance_rate,avg_grade,assignments_completed,behavioral_score,participation_score,at_risk,risk_score,reasons,suggested_intervention
+1001,Aarav S,0.92,85,10,8,7,0,0.11191994977846377,,Maintain regular feedback and positive reinforcement
+1002,Diya M,0.75,68,8,6,5,1,0.7440857901940227,,Maintain regular feedback and positive reinforcement
+1003,Vihaan K,0.88,78,9,7,6,0,0.265126252560096,,Maintain regular feedback and positive reinforcement
+1004,Anaya R,0.6,55,6,5,4,1,0.9480295548897898,"Low attendance, Low grades, Low participation",Schedule attendance counseling and parent contact + Assign tutoring and weekly progress check-ins + Encourage group study and class participation tasks
+1005,Advait P,0.95,90,12,9,8,0,0.0439537299554818,,Maintain regular feedback and positive reinforcement
+1006,Myra T,0.7,62,7,5,5,1,0.8770193636738447,"Low attendance, Low grades",Schedule attendance counseling and parent contact + Assign tutoring and weekly progress check-ins
+1007,Reyansh G,0.85,80,9,7,7,0,0.30305633438059026,,Maintain regular feedback and positive reinforcement
+1008,Ira N,0.55,58,5,4,3,1,0.9774409276283434,"Low attendance, Low grades, Low participation",Schedule attendance counseling and parent contact + Assign tutoring and weekly progress check-ins + Encourage group study and class participation tasks
+1009,Atharv L,0.98,93,12,9,9,0,0.03200934421101823,,Maintain regular feedback and positive reinforcement
+1010,Priya R,0.62,59,6,4,4,1,0.9566282273963822,"Low attendance, Low grades, Low participation",Schedule attendance counseling and parent contact + Assign tutoring and weekly progress check-ins + Encourage group study and class participation tasks
